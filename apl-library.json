@@ -3,7 +3,7 @@
  "package": "phply",
  "version": "1.0.0",
  "title": "مكتبة phply للغة APL",
- "description": "مكتبة phply للغة APL. كلمات عربية للغة APL تلف حزمة phply.",
+ "description": "تحليل شيفرة PHP بأسماء عربية: المعجم والشجرة والتحويل إلى بايثون.",
  "entry": "phply_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
